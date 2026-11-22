@@ -1,0 +1,65 @@
+{
+  "name": "dsh-plugin-vitality",
+  "version": "0.2.0",
+  "description": "插件活力台：把插件生态的体检结果（健康度 / 更新频率 / 五档分层）搬进 DSH 右侧栏——只读、可刷新、数据文件缺失时优雅降级。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "keywords": [
+    "cordis",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "plugin",
+    "sidebar",
+    "vitality",
+    "monitor"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "bushizhanghan",
+    "email": "bushizhanghan@users.noreply.github.com",
+    "url": "https://github.com/bushizhanghan"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bushizhanghan/dsh-plugin-vitality.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bushizhanghan/dsh-plugin-vitality/issues"
+  },
+  "homepage": "https://github.com/bushizhanghan/dsh-plugin-vitality#readme",
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}

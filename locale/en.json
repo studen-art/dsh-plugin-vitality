@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plugin Vitality",
+    "description": "Read-only health board for the plugin ecosystem: healthy / outdated / failed to load, grouped into high, mid, low, dormant and extinct tiers. Reads a vitality JSON file and explains itself instead of going blank when that file is missing or broken."
+  }
+}

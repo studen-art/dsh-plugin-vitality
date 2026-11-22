@@ -1,0 +1,26 @@
+# dsh-plugin-vitality · bundle 层（对应 package.json#dsh.bundle.patch）
+#
+# 只插入一行 loader entry。这里的一条 entry 同时承载两半：
+#   · Host 半边  —— package.json#main（lib/index.js），提供 /vitality/api/* 只读接口
+#   · 浏览器半边 —— package.json#dsh.client（lib/client.js），由 client-modules 服务装载
+# 所以「host service + client ui」不是两条 entry：两条会重复 apply 同一个模块。
+#
+# id 用 `vitality-` 前缀，避免与现存 275 条 loader entry 撞名：
+# 安装后它在 plugin_manager 里显示为 entryId = include:vitality-panel。
+#
+# 想改默认值不要改这个文件（升级会被覆盖），在你的 profile 补丁层里按 id 覆盖：
+#   - id: vitality-panel
+#     config: { dataPath: D:/某处/插件体检.json }
+- insert:
+    - id: vitality-panel
+      name: dsh-plugin-vitality
+      # config:
+      #   # 体检数据文件（JSON）。缺省按 "$DSH_HOME/vitality/插件体检.json" 解析，
+      #   # 找不到才回落到插件内置的开发机路径；换地方就在这里显式给 dataPath。
+      #   dataPath: ~/.dsh/vitality/插件体检.json
+      #   # 「多久没更新算过期」的天数阈值（面板上的过期高亮用）
+      #   staleDays: 30
+      #   # 额外放行的 Host 名；默认只认 localhost / IP 字面量
+      #   allowHosts: []
+      #   # 单次读取的数据文件上限（字节），超过直接判 invalid 而不是把 host 撑爆
+      #   maxBytes: 16777216
