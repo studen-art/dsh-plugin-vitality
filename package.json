@@ -42,12 +42,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bushizhanghan/dsh-plugin-vitality.git"
+    "url": "git+https://github.com/studen-art/dsh-plugin-vitality.git"
   },
   "bugs": {
-    "url": "https://github.com/bushizhanghan/dsh-plugin-vitality/issues"
+    "url": "https://github.com/studen-art/dsh-plugin-vitality/issues"
   },
-  "homepage": "https://github.com/bushizhanghan/dsh-plugin-vitality#readme",
+  "homepage": "https://github.com/studen-art/dsh-plugin-vitality#readme",
   "dsh": {
     "manifestVersion": 1,
     "bundle": {
