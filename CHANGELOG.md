@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.1 · 2026-12-14
+
+### Changed
+
+- Public distribution metadata now points at the `studen-art/dsh-plugin-vitality` repository.
+- No runtime logic changes from 0.2.0; the panel, bundle, and client code are unchanged.
+
 ## 0.2.0 · 2026-11-17
 
 ### Added

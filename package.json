@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-vitality",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "插件活力台：把插件生态的体检结果（健康度 / 更新频率 / 五档分层）搬进 DSH 右侧栏——只读、可刷新、数据文件缺失时优雅降级。",
   "type": "module",
   "main": "./lib/index.js",
